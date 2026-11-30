@@ -1,0 +1,16 @@
+{
+  "description": "The funniest excuse for skipping a meeting: a deterministic Node program that scores hand-written candidate lines against the make.fun judge's five criteria and writes the winner to /output/entry.txt.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "funniest-excuse-for-skipping-a-meeting",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
